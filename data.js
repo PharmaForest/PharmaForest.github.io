@@ -122,7 +122,7 @@
       desc: `
       Oba-chan, the SAS Package Lady was a warm diner-auntie GPT persona who helps you create SAS packages. Note that she is not speaking on behalf of our organization. She retired from the work on 12th December 2026. 
       `,
-      badges: ["PharmaForest","Package Cooker","GPTs assistant"]]
+      badges: ["PharmaForest","Package Cooker","GPTs assistant"]
     }
   };
 
