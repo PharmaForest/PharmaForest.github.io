@@ -142,13 +142,6 @@
     ...navigatorElements
   };
 
-const cloneLink = (link) => ({...link});
-const resolveLink = (link) => link.navigatorKey ? cloneLink(navigatorLinks[link.navigatorKey]) : cloneLink(link);
-
-Object.values(items).forEach((item) => {
-  item.links = (item.links || []).map(resolveLink);
-});
-
 const layoutMap = Object.fromEntries(
   Object.entries(repositories)
     .filter(([, item]) => item.layout)
