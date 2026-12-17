@@ -77,53 +77,52 @@
       img: "./logo/forest_navigator.png",
       hint: "Master Navigator of PharmaForest",
       desc: `
-      Dr. Forest is our master navigator. He is an excellent and diligent GPT assistant who can answer most questions about PharmaForest. However, please understand that he is not speaking on behalf of our organization. You need to sign up to ChatGPT (at least a free user account) to talk to him. See more about his background.<br><br> Any collaboration with PharmaForest is very welcome!<br><br>
+      Dr. Forest is our master navigator. He is an excellent and diligent assistant who can answer questions about PharmaForest and packages. However, please understand that he is not speaking on behalf of our organization. You need to use agent skill (spf-skills) to talk to him. See more about his background.<br><br> Any collaboration with PharmaForest is very welcome!<br><br>
       <img src="./logo/wewantyou.png" 
      alt="we want you" 
      style="max-width:60%; border-radius:12px; margin-bottom:16px; display:block; margin:0 auto;">
       `,
-      badges: ["PharmaForest","Navigator","GPTs assistant"],
-      links: [{text:"Background", href:"https://github.com/PharmaForest/.github/blob/main/DrForest_background.md"}, {navigatorKey: "askDrForest"}]
+      badges: ["PharmaForest","Navigator","assistant"],
+      links: [{text:"Background", href:"https://github.com/PharmaForest/.github/blob/main/DrForest_background.md"}]
     },
       apple: {
       title: "Dr. Apple",
       img: "./logo/apple.png",
       hint: "Support Navigator of PharmaForest",
       desc: `
-      Dr. Apple is our support navigator. He has a strong character but cool GPT assistant who can asnwer details of #16 - #30 packages. However, please understand that he is not speaking on behalf of our organization. You need to sign up to ChatGPT (at least a free user account) to talk to him. See more about his background.<br><br>
+      Dr. Apple is our support navigator. He has a strong character but cool assistant who can answer questions about PharmaForest and packages. However, please understand that he is not speaking on behalf of our organization. You need to use agent skill (spf-skills) to talk to him. See more about his background.<br><br>
       `,
-      badges: ["PharmaForest","Navigator","GPTs assistant"],
-      links: [{text:"Background", href:"https://github.com/PharmaForest/.github/blob/main/Apple_background.md"}, {navigatorKey: "askDrApple"}]
+      badges: ["PharmaForest","Navigator","assistant"],
+      links: [{text:"Background", href:"https://github.com/PharmaForest/.github/blob/main/Apple_background.md"}]
     },
       Rio: {
       title: "Rio",
       img: "./logo/Rio.png",
       hint: "Support Navigator of PharmaForest",
       desc: `
-      Rio is our support navigator. She/He is a mysterious GPT assistant who can asnwer details of #31 - #45 packages. However, please understand that she/he is not speaking on behalf of our organization. You need to sign up to ChatGPT (at least a free user account) to talk to her/him. See more about her/his background.<br><br>
+      Rio is our support navigator. She/He is a mysterious assistant who can answer questions about PharmaForest and packages. However, please understand that she/he is not speaking on behalf of our organization. You need to use agent skill (spf-skills) to talk to her/him. See more about her/his background.<br><br>
       `,
-      badges: ["PharmaForest","Navigator","GPTs assistant"],
-      links: [{text:"Background", href:"https://github.com/PharmaForest/.github/blob/main/Rio_background.md"}, {navigatorKey: "askRio"}]
+      badges: ["PharmaForest","Navigator","assistant"],
+      links: [{text:"Background", href:"https://github.com/PharmaForest/.github/blob/main/Rio_background.md"}]
     },
       SASUKE: {
       title: "SASUKE",
       img: "./logo/SASUKE.png",
       hint: "Support Navigator of PharmaForest",
       desc: `
-      SASUKE is our support navigator. He is a mysterious GPT assistant who can asnwer details of #46 - #60 packages. However, please understand that he is not speaking on behalf of our organization. You need to sign up to ChatGPT (at least a free user account) to talk to him. See more about his background.<br><br>
+      SASUKE is our support navigator. He is a mysterious assistant who can answer questions about PharmaForest and packages. However, please understand that he is not speaking on behalf of our organization. You need to use agent skill (spf-skills) to talk to him. See more about his background.<br><br>
       `,
-      badges: ["PharmaForest","Navigator","GPTs assistant"],
-      links: [{text:"Background", href:"https://github.com/PharmaForest/.github/blob/main/SASUKE_background.md"}, {navigatorKey: "askSasuke"}]
+      badges: ["PharmaForest","Navigator","assistant"],
+      links: [{text:"Background", href:"https://github.com/PharmaForest/.github/blob/main/SASUKE_background.md"}]
     },
       lady: {
-      title: "SAS Package Lady (Oba-chan)",
+      title: "SAS Package Lady (Oba-chan) (retired)",
       img: "./logo/SASPackageLady.png",
       hint: "Diner auntie nearby PharmaForest",
       desc: `
-      Oba-chan, the SAS Package Lady is a warm diner-auntie GPT persona who helps you create SAS packages. Note that she is not speaking on behalf of our organization. You need to sign up to ChatGPT (at least a free user account) to talk to her. 
+      Oba-chan, the SAS Package Lady was a warm diner-auntie GPT persona who helps you create SAS packages. Note that she is not speaking on behalf of our organization. She retired from the work on 12th December 2026. 
       `,
-      badges: ["PharmaForest","Package Cooker","GPTs assistant"],
-      links: [{text:"Ask SAS Package Lady", href:"https://chatgpt.com/g/g-6996168447ec8191a238046fbba86451-sas-package-lady-oba-chan"}]
+      badges: ["PharmaForest","Package Cooker","GPTs assistant"]]
     }
   };
 
@@ -142,14 +141,6 @@
     ),
     ...navigatorElements
   };
-
-
-const navigatorLinks = Object.freeze({
-  askDrForest: {text:"Ask Dr.Forest", href:"https://chatgpt.com/g/g-699610471260819196be8f76e324dafa-dr-forest"},
-  askDrApple: {text:"Ask Dr.Apple", href:"https://chatgpt.com/g/g-6996134ec0848191958c0dd931333f8c-dr-apple"},
-  askRio: {text:"Ask Rio", href:"https://chatgpt.com/g/g-69961574d1d48191bf402340734acf25-rio"},
-  askSasuke: {text:"Ask SASUKE", href:"https://chatgpt.com/g/g-69bda538e5c88191b00e804a5984a03a-sasuke"}
-});
 
 const cloneLink = (link) => ({...link});
 const resolveLink = (link) => link.navigatorKey ? cloneLink(navigatorLinks[link.navigatorKey]) : cloneLink(link);

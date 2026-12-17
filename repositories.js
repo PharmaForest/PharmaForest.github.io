@@ -10,7 +10,7 @@ const repositories = {
       features: ["Kaplan-Meier Plot", "Swimmer Plot", "Waterfall Plot", "Forest Plot", "Spider Plot", "Oncology", "Plot"],
       macros: ["%kaplan_meier_plot()","%swimmer_plot()","%waterfall_plot()", "%forest_plot()", "%spider_plot()"],
       badges: ["PharmaForest Original","Oncology","Output/Visualization","MIT"],
-      links: [{text:"OncoPlotter", href:"https://github.com/PharmaForest/OncoPlotter"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"OncoPlotter", href:"https://github.com/PharmaForest/OncoPlotter"}],
       layout: {x: 40, y: 100, scale: 0.6},
     },
     sashash: {
@@ -24,7 +24,7 @@ const repositories = {
       features: ["hash object"],
       macros: ["%kvlookup()","%keycheck()","%kduppchk()"],
       badges: ["hash","Data Utility","MIT"],
-      links: [{text:"sashash", href:"https://github.com/PharmaForest/sashash"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"sashash", href:"https://github.com/PharmaForest/sashash"}],
       layout: {x: 150, y: 100, scale: 0.6},
     },
     sas_dataset_json: {
@@ -38,7 +38,7 @@ const repositories = {
       features: ["Dataset JSON"],
       macros: ["%m_sas_to_json1_1()","%m_json1_1_to_sas()","%m_sas_to_ndjson1_1()","%m_ndjson1_1_to_sas()","%m_ndjson1_1_to_sas_stream()"],
       badges: ["Dataset JSON","Data Utility","MIT"],
-      links: [{text:"sas_dataset_json", href:"https://github.com/PharmaForest/sas_dataset_json"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"sas_dataset_json", href:"https://github.com/PharmaForest/sas_dataset_json"}],
       layout: {x: 260, y: 100, scale: 0.6},
     },
     saspacer: {
@@ -52,7 +52,7 @@ const repositories = {
       features: ["SAS Packages"],
       macros: ["%ex2pac()","%pac2ex()"],
       badges: ["SAS Packages","Other","MIT"],
-      links: [{text:"SASPACer", href:"https://github.com/PharmaForest/SASPACer"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"SASPACer", href:"https://github.com/PharmaForest/SASPACer"}],
       layout: {x: 100, y: 200, scale: 0.6},
     },
     misc: {
@@ -68,7 +68,7 @@ const repositories = {
       "swapn() routine","swapc() routine","swapn_vec() routine","swapc_vec() routine",
       "%view_swatch()", "%line_swatch()", "%symbol_swatch()", "%derive_epoch()"],
       badges: ["PharmaForest Original","Miscellaneous","Other","MIT"],
-      links: [{text:"misc", href:"https://github.com/PharmaForest/misc"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"misc", href:"https://github.com/PharmaForest/misc"}],
       layout: {x: 206, y: 200, scale: 0.6},
     },
     sas_faker: {
@@ -82,7 +82,7 @@ const repositories = {
       features: ["Dummy Data", "CDISC", "SDTM", "ADaM"],
       macros: ["%sas_faker()"],
       badges: ["Dummy Data","Data Utility","MIT"],
-      links: [{text:"sas_faker", href:"https://github.com/PharmaForest/sas_faker"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"sas_faker", href:"https://github.com/PharmaForest/sas_faker"}],
       layout: {x: 317, y: 200, scale: 0.6},
     },
     saslogchecker: {
@@ -96,7 +96,7 @@ const repositories = {
       features: ["Log Checking", "Log", "Check"],
       macros: ["%interact_logchk()", "%logchk2directory()"],
       badges: ["Log","Checker","MIT"],
-      links: [{text:"saslogchecker", href:"https://github.com/PharmaForest/saslogchecker"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"saslogchecker", href:"https://github.com/PharmaForest/saslogchecker"}],
       layout: {x: 40, y: 295, scale: 0.6},
     },
     sas_compare: {
@@ -110,7 +110,7 @@ const repositories = {
       features: ["Compare", "Check"],
       macros: ["%ads_compare()"],
       badges: ["Compare","Checker","MIT"],
-      links: [{text:"sas_compare", href:"https://github.com/PharmaForest/sas_compare"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"sas_compare", href:"https://github.com/PharmaForest/sas_compare"}],
       layout: {x: 150, y: 295, scale: 0.6},
     },
     rtfcreator: {
@@ -124,7 +124,7 @@ const repositories = {
       features: ["rtf", "Table"],
       macros: ["%rtfcreator()"],
       badges: ["rtf","ODSTable","Output/Visualization","MIT"],
-      links: [{text:"rtfcreator", href:"https://github.com/PharmaForest/rtfcreator"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"rtfcreator", href:"https://github.com/PharmaForest/rtfcreator"}],
       layout: {x: 260, y: 295, scale: 0.6},
     },
     shutter_chance: {
@@ -138,7 +138,7 @@ const repositories = {
       features: ["Snapshot", "Macro variables", "status", "check"],
       macros: ["%shutter_chance()", "%macro_variable_shutter_chance()"],
       badges: ["checkpoint","scope","Checker","MIT"],
-      links: [{text:"shutter_chance", href:"https://github.com/PharmaForest/shutter_chance"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"shutter_chance", href:"https://github.com/PharmaForest/shutter_chance"}],
       layout: {x: 369, y: 295, scale: 0.61},
     },
     devil: {
@@ -152,7 +152,7 @@ const repositories = {
       features: ["Collaborative", "Ideas", "library"],
       macros: ["%chatDMS() (Ryo Nakaya)", "text2morse() (Yutaka Morioka)", "%life_game() (Yutaka Morioka)","%sudoku_solver() (Miyuki Aso)","%hanabi() (Akira Matsuzawa, Yutaka Morioka, Ryo Nakaya)"],
       badges: ["PharmaForest Original","devil","collaborative","400 years","Other","MIT"],
-      links: [{text:"devil", href:"https://github.com/PharmaForest/devil"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"devil", href:"https://github.com/PharmaForest/devil"}],
       layout: {x: 366, y: 100, scale: 0.66},
     },
     xattr_kit: {
@@ -166,7 +166,7 @@ const repositories = {
       features: ["Extended attributes"],
       macros: ["%xattr_set_var()", "%xattr_set_ds()", "%list_xattr()", "%xattr_in()", "%xattr2macrovar()"],
       badges: ["extended attributes","Data Utility","MIT"],
-      links: [{text:"xattr_kit", href:"https://github.com/PharmaForest/xattr_kit"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"xattr_kit", href:"https://github.com/PharmaForest/xattr_kit"}],
       layout: {x: 423, y: 205, scale: 0.63},
     },
     cloak: {
@@ -180,7 +180,7 @@ const repositories = {
       features: ["FCMP functions", "Check-in", "Check-out", "Storage"],
       macros: ["cloak_num()", "cloak_char()", "%queue_init()", "%enqueue()", "%dequeue()", "%queue_peek()", "%stack_init()", "%stack_push()", "%stack_pop()", "%stack_peek()"],
       badges: ["check-in/check-out","Data Utility","MIT"],
-      links: [{text:"cloak", href:"https://github.com/PharmaForest/cloak"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"cloak", href:"https://github.com/PharmaForest/cloak"}],
       layout: {x: 530, y: 200, scale: 0.6},
     },
     vis_review_kit: {
@@ -194,7 +194,7 @@ const repositories = {
       features: ["Visual Review"],
       macros: ["%event_gant_excel()", "%upset_plot()"],
       badges: ["Visual review","Output/Visualization","MIT"],
-      links: [{text:"vis_review_kit", href:"https://github.com/PharmaForest/vis_review_kit"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"vis_review_kit", href:"https://github.com/PharmaForest/vis_review_kit"}],
       layout: {x: 470, y: 295, scale: 0.6},
     },
     odstable_layoutshowcase: {
@@ -208,7 +208,7 @@ const repositories = {
       features: ["ODSTable", "Layout", "Examples"],
       macros: ["%odstable_layoutshowcase()"],
       badges: ["ODSTable","Output/Visualization","MIT"],
-      links: [{text:"odstable_layoutshowcase", href:"https://github.com/PharmaForest/odstable_layoutshowcase"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"odstable_layoutshowcase", href:"https://github.com/PharmaForest/odstable_layoutshowcase"}],
       layout: {x: 473, y: 100, scale: 0.6},
     },
     maxims4sas: {
@@ -222,7 +222,7 @@ const repositories = {
       features: ["Maxims", "Best Practices"],
       macros: ["%sas_maxims()"],
       badges: ["maxims","Other","MIT"],
-      links: [{text:"maxims4sas", href:"https://github.com/PharmaForest/maxims4sas"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"maxims4sas", href:"https://github.com/PharmaForest/maxims4sas"}],
       layout: {x: 94, y: 390, scale: 0.6},
     },
     laglead: {
@@ -236,7 +236,7 @@ const repositories = {
       features: ["lead", "lag"],
       macros: ["%laglead()"],
       badges: ["lag","lead","Data Utility","MIT"],
-      links: [{text:"laglead", href:"https://github.com/PharmaForest/laglead"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"laglead", href:"https://github.com/PharmaForest/laglead"}],
       layout: {x: 205, y: 390, scale: 0.6},
     },
     ctcae5_grader: {
@@ -250,7 +250,7 @@ const repositories = {
       features: ["CTCAE", "Grading"],
       macros: ["%CTCAE_XXX() [e.g. %CTCAE_ALT()]"],
       badges: ["CTCAE","grading","Data Utility","MIT"],
-      links: [{text:"ctcae5_grader", href:"https://github.com/PharmaForest/ctcae5_grader"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"ctcae5_grader", href:"https://github.com/PharmaForest/ctcae5_grader"}],
       layout: {x: 315, y: 389, scale: 0.6},
     },
     love_matrix: {
@@ -264,7 +264,7 @@ const repositories = {
       features: ["matrix", "operations"],
       macros: ["%matrix_mult()", "%matrix_inverse()", "%matrix_identity()", "%matrix_determinant()", "%matrix_transpose()", "%matrix_cholesky_decomposition()"],
       badges: ["matrix","love","Data Utility","MIT"],
-      links: [{text:"love_matrix", href:"https://github.com/PharmaForest/love_matrix"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"love_matrix", href:"https://github.com/PharmaForest/love_matrix"}],
       layout: {x: 422, y: 390, scale: 0.56},
     },
     SASPACerShiny: {
@@ -278,7 +278,7 @@ const repositories = {
       features: ["SAS Packages", "Shiny"],
       macros: ["Not Applicable (SASPACerShiny::run_app())"],
       badges: ["SAS Packages","R", "Shiny", "Other","MIT"],
-      links: [{text:"SASPACerShiny", href:"https://github.com/PharmaForest/SASPACerShiny"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"SASPACerShiny", href:"https://github.com/PharmaForest/SASPACerShiny"}],
       layout: {x: 530, y: 390, scale: 0.6},
     },
     change_tracer_dog: {
@@ -292,7 +292,7 @@ const repositories = {
       features: ["Trace", "Dataset", "Change"],
       macros: ["%dog_patrol()", "%sniffer_compare()", "%patrol_end()", "%dog_chatter()"],
       badges: ["tracer","datasets", "change", "dog", "Checker","MIT"],
-      links: [{text:"change_tracer_dog", href:"https://github.com/PharmaForest/change_tracer_dog"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"change_tracer_dog", href:"https://github.com/PharmaForest/change_tracer_dog"}],
       layout: {x: 40, y: 482, scale: 0.61},
     },
     yaml_writer: {
@@ -306,7 +306,7 @@ const repositories = {
       features: ["YAML"],
       macros: ["%yaml_start()", "%yaml_end()", "%dataset_export()", "%nest()", "%inline_nest()"],
       badges: ["yaml", "Other","MIT"],
-      links: [{text:"yaml_writer", href:"https://github.com/PharmaForest/yaml_writer"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"yaml_writer", href:"https://github.com/PharmaForest/yaml_writer"}],
       layout: {x: 150, y: 482, scale: 0.6},
     },
     adamski: {
@@ -323,7 +323,7 @@ const repositories = {
         "%derive_var_analysis_ratio()","%derive_var_extreme_flag()","%derive_var_pchg()","%derive_var_trtdurd()"
       ],
       badges: ["ADaM", "Data Utility","Apache-2.0"],
-      links: [{text:"Adamski", href:"https://github.com/PharmaForest/adamski"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"Adamski", href:"https://github.com/PharmaForest/adamski"}],
       layout: {x: 260, y: 482, scale: 0.6},
     },
     RWDExpress: {
@@ -337,7 +337,7 @@ const repositories = {
       features: ["RWD", "Big Data", "Express"],
       macros: ["%index_single_key()", "%small_world()", "%split_world()"],
       badges: ["RWD", "Big Data", "Data Utility","MIT"],
-      links: [{text:"RWDExpress", href:"https://github.com/PharmaForest/RWDExpress"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"RWDExpress", href:"https://github.com/PharmaForest/RWDExpress"}],
       layout: {x: 370, y: 483, scale: 0.62},
     },
     freqsum: {
@@ -351,7 +351,7 @@ const repositories = {
       features: ["Frequency tabulations", "Summary statistics"],
       macros: ["%freqStat()", "%summaryStat()"],
       badges: ["Frequency","Summary","Output/Visualization","MIT"],
-      links: [{text:"freqsum", href:"https://github.com/PharmaForest/freqsum"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"freqsum", href:"https://github.com/PharmaForest/freqsum"}],
       layout: {x: 475, y: 482, scale: 0.6},
     },
     qc_cat_referee: {
@@ -365,7 +365,7 @@ const repositories = {
       features: ["QC", "Integrity constraints"],
       macros: ["%cat_rule_judgment()", "%cat_unique_judgment()", "%cat_unique_not_missing_judgment()"],
       badges: ["QC","Constraints","Checker","MIT"],
-      links: [{text:"qc_cat_referee", href:"https://github.com/PharmaForest/qc_cat_referee"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"qc_cat_referee", href:"https://github.com/PharmaForest/qc_cat_referee"}],
       layout: {x: 96, y: 579, scale: 0.6},
     },
     SASToolbox: {
@@ -379,7 +379,7 @@ const repositories = {
       features: ["Tools", "handling all at once"],
       macros: ["%trancd2u8_d()", "%Read_csv_in_folder()", "%Read_excel_in_folder()", "%includeAll()"],
       badges: ["encoding","files","Data Utility","MIT"],
-      links: [{text:"SASToolbox", href:"https://github.com/PharmaForest/SASToolbox"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"SASToolbox", href:"https://github.com/PharmaForest/SASToolbox"}],
       layout: {x: 206, y: 581, scale: 0.59},
     },
     trial_flow: {
@@ -393,7 +393,7 @@ const repositories = {
       features: ["trial flow", "diagrams"],
       macros: ["%diagram_box()", "%diagram_line()", "%diagram_plot()"],
       badges: ["trial flow diagrams","Output/Visualization","MIT"],
-      links: [{text:"trial_flow", href:"https://github.com/PharmaForest/trial_flow"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"trial_flow", href:"https://github.com/PharmaForest/trial_flow"}],
       layout: {x: 315, y: 579, scale: 0.64},
     },
     valivali: {
@@ -407,7 +407,7 @@ const repositories = {
       features: ["validation", "assertion", "documentation"],
       macros: ["%mp_assertdataset()", "%mp_assertgraph()", "other macros in {sasjscore}", "%set_tmp_lib()", "%create_report()"],
       badges: ["validation","Checker","MIT"],
-      links: [{text:"valivali", href:"https://github.com/PharmaForest/valivali"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"valivali", href:"https://github.com/PharmaForest/valivali"}],
       layout: {x: 423, y: 579, scale: 0.6},
     },
     mergex: {
@@ -421,7 +421,7 @@ const repositories = {
       features: ["merge", "non-standard joins"],
       macros: ["%varconf_merge()", "%rolling_match()"],
       badges: ["merge/join","Data Utility","MIT"],
-      links: [{text:"mergex", href:"https://github.com/PharmaForest/mergex"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"mergex", href:"https://github.com/PharmaForest/mergex"}],
       layout: {x: 530, y: 579, scale: 0.64},
     },
     basketMiningKit: {
@@ -435,7 +435,7 @@ const repositories = {
       features: ["Association analysis"],
       macros: ["%association_rule_mining()"],
       badges: ["Association analysis","Output/Visualization","MIT"],
-      links: [{text:"basketMiningKit", href:"https://github.com/PharmaForest/basketMiningKit"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"basketMiningKit", href:"https://github.com/PharmaForest/basketMiningKit"}],
       layout: {x: 40, y: 672, scale: 0.63},
     },
     datacut_sas: {
@@ -449,7 +449,7 @@ const repositories = {
       features: ["Data-cut", "SDTM", "CDISC"],
       macros: ["%cutoff_setting()", "%cutoff_overwrite()", "%cutoff_delete()", "%cutoff_missing()", "%delete_participants()", "%output_and_report()"],
       badges: ["Data-cut","SDTM","raw data","Data Utility","MIT"],
-      links: [{text:"datacut_sas", href:"https://github.com/PharmaForest/datacut_sas"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"datacut_sas", href:"https://github.com/PharmaForest/datacut_sas"}],
       layout: {x: 150, y: 672, scale: 0.6},
     },
     retro_spell_check: {
@@ -463,7 +463,7 @@ const repositories = {
       features: ["Spell", "Check"],
       macros: ["%retro_spell_check()"],
       badges: ["Spell check","Batch","Checker","MIT"],
-      links: [{text:"retro_spell_check", href:"https://github.com/PharmaForest/retro_spell_check"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"retro_spell_check", href:"https://github.com/PharmaForest/retro_spell_check"}],
       layout: {x: 260, y: 672, scale: 0.64},
     },
     sas_dataset_toon: {
@@ -477,7 +477,7 @@ const repositories = {
       features: ["TOON", "Convert"],
       macros: ["%sas2toon()", "%toon2sas()"],
       badges: ["TOON","Converter","Data Utility","MIT"],
-      links: [{text:"sas_dataset_toon", href:"https://github.com/PharmaForest/sas_dataset_toon"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"sas_dataset_toon", href:"https://github.com/PharmaForest/sas_dataset_toon"}],
       layout: {x: 370, y: 672, scale: 0.6},
     },
     defensivechk: {
@@ -491,7 +491,7 @@ const repositories = {
       features: ["defensive", "Check"],
       macros: ["%defensivechk()"],
       badges: ["Defensive Checks","macro","Checker","MIT"],
-      links: [{text:"defensivechk", href:"https://github.com/PharmaForest/defensivechk"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"defensivechk", href:"https://github.com/PharmaForest/defensivechk"}],
       layout: {x: 476, y: 672, scale: 0.63},
     },
     GetCDISCCodelist: {
@@ -505,7 +505,7 @@ const repositories = {
       features: ["CDISC", "Codelists"],
       macros: ["%GetCDISCCodelist()"],
       badges: ["CDISC","Codelists","fetch","Other","MIT"],
-      links: [{text:"GetCDISCCodelist", href:"https://github.com/PharmaForest/GetCDISCCodelist"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"GetCDISCCodelist", href:"https://github.com/PharmaForest/GetCDISCCodelist"}],
       layout: {x: 96, y: 762, scale: 0.6},
     },
     kpi_viz_toolbox: {
@@ -519,7 +519,7 @@ const repositories = {
       features: ["KPI", "Visualization"],
       macros: ["%number_kpi()", "%proportion_kpi()"],
       badges: ["KPI","proc GKPI","Output/Visualization","MIT"],
-      links: [{text:"kpi_viz_toolbox", href:"https://github.com/PharmaForest/kpi_viz_toolbox"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"kpi_viz_toolbox", href:"https://github.com/PharmaForest/kpi_viz_toolbox"}],
       layout: {x: 207, y: 763, scale: 0.6},
     },
     outlier_screening: {
@@ -533,7 +533,7 @@ const repositories = {
       features: ["Outlier", "Detection"],
       macros: ["%outlier_sd()", "%outlier_mad()", "%outlier_iqr()", "%outlier_all3()"],
       badges: ["Outlier","Screening","Checker","MIT"],
-      links: [{text:"outlier_screening", href:"https://github.com/PharmaForest/outlier_screening"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"outlier_screening", href:"https://github.com/PharmaForest/outlier_screening"}],
       layout: {x: 316, y: 761, scale: 0.59},
     },
     sARDen: {
@@ -547,7 +547,7 @@ const repositories = {
       features: ["ARD", "CDISC", "ARS", "Analysis Results"],
       macros: ["%sard_summary()", "%sard_tabulate()", "%sard_stack_hierarchical()", "%sard_stack_hierarchical_count()", "%bind_ard()", "%xrdm_set()"],
       badges: ["ARD","Analysis Results Data","Data Utility","MIT"],
-      links: [{text:"sARDen", href:"https://github.com/PharmaForest/sARDen"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"sARDen", href:"https://github.com/PharmaForest/sARDen"}],
       layout: {x: 40, y: 851, scale: 0.6},
     },
     sARDenX: {
@@ -561,7 +561,7 @@ const repositories = {
       features: ["ARD", "CDISC", "ARS", "Analysis Results"],
       macros: ["%sard_stats_t_test()", "%sard_stats_fisher_test()"],
       badges: ["ARD","Analysis Results Data","Data Utility","MIT"],
-      links: [{text:"sARDenX", href:"https://github.com/PharmaForest/sARDenX"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"sARDenX", href:"https://github.com/PharmaForest/sARDenX"}],
       layout: {x: 150, y: 851, scale: 0.6},
     },
     sARDenMTS: {
@@ -575,7 +575,7 @@ const repositories = {
       features: ["ARD", "CDISC", "ARS", "Analysis Results", "Metadata", "ARM-TS"],
       macros: ["%ars_init()", "%ars_write_yaml()", "%ars_add_study()", "%ars_add_dataset()", "%ars_add_variable()", "%ars_add_statistic()", "%ars_add_layout()", "%ars_add_meta()", "%ars_add_model()", "%ars_add_estimand()", "%ars_add_contrast()", "%ars_add_multiplicity()", "%ars_add_group()", "%ars_add_layout()"],
       badges: ["ARD","Analysis Results Data","Metadata","Data Utility","MIT"],
-      links: [{text:"sARDenMTS", href:"https://github.com/PharmaForest/sARDenMTS"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"sARDenMTS", href:"https://github.com/PharmaForest/sARDenMTS"}],
       layout: {x: 260, y: 851, scale: 0.6},
     },
     corr: {
@@ -589,7 +589,7 @@ const repositories = {
       features: ["Association analysis", "Correlation", "heatmap", "scatter matrix", "plot"],
       macros: ["%association_matrix()", "%heatmap()", "%scatter_matrix()"],
       badges: ["Association","Correlation","Output/Visualization","MIT"],
-      links: [{text:"corr", href:"https://github.com/PharmaForest/corr"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"corr", href:"https://github.com/PharmaForest/corr"}],
       layout: {x: 423, y: 761, scale: 0.64},
     },
     sas2typst_report: {
@@ -603,7 +603,7 @@ const repositories = {
       features: ["Typst", "Report"],
       macros: ["%typst_start()", "%typst_end()", "%typ_dataset_csv()"],
       badges: ["typst","report","Output/Visualization","MIT"],
-      links: [{text:"sas2typst_report", href:"https://github.com/PharmaForest/sas2typst_report"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"sas2typst_report", href:"https://github.com/PharmaForest/sas2typst_report"}],
       layout: {x: 531, y: 764, scale: 0.62},
     },
     dataset_maker: {
@@ -617,7 +617,7 @@ const repositories = {
       features: ["SAS", "datasets"],
       macros: ["%ds2datalines()"],
       badges: ["dataset","generator","Data Utility","MIT"],
-      links: [{text:"dataset_maker", href:"https://github.com/PharmaForest/dataset_maker"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"dataset_maker", href:"https://github.com/PharmaForest/dataset_maker"}],
       layout: {x: 370, y: 854, scale: 0.6},
     },  
     sashighlight: {
@@ -631,7 +631,7 @@ const repositories = {
       features: ["Highlight", "plots"],
       macros: ["%fig_setup()", "%highlight_attrmap()", "%highlight_refline()", "%highlight_spaghetti()", "%highlight_series()", "%highlight_scatter_by_individual()", "%highlight_scatter_by_group()"],
       badges: ["ODS Graphics","Highlight","Output/Visualization","MIT"],
-      links: [{text:"sashighlight", href:"https://github.com/PharmaForest/sashighlight"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"sashighlight", href:"https://github.com/PharmaForest/sashighlight"}],
       layout: {x: 476, y: 854, scale: 0.62},
     },   
     sasdogs: {
@@ -645,7 +645,7 @@ const repositories = {
       features: ["Documentation", "SAS code", "SAS Packages", "GitHub Pages"],
       macros: ["%collectFiles()", "%generateMD()", "%packageDoc()", "%generateNB()"],
       badges: ["Documentation","Package","Other","MIT"],
-      links: [{text:"sasdogs", href:"https://github.com/PharmaForest/SASDoGs"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"sasdogs", href:"https://github.com/PharmaForest/SASDoGs"}],
       layout: {x: 96, y: 942, scale: 0.6},
     },
     pharma_graph_gallery: {
@@ -659,7 +659,7 @@ const repositories = {
       features: ["graph", "templates", "gallery"],
       macros: ["%pharma_graph_gallery()","%sg001() ~ %sg040()"],
       badges: ["Graph","Output/Visualization","MIT"],
-      links: [{text:"pharma_graph_gallery", href:"https://github.com/PharmaForest/pharma_graph_gallery"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"pharma_graph_gallery", href:"https://github.com/PharmaForest/pharma_graph_gallery"}],
       layout: {x: 205, y: 943, scale: 0.64},
     },
     rich_kaplan_meier_plot: {
@@ -673,7 +673,7 @@ const repositories = {
       features: ["graph", "survival analysis", "visualization", "Kaplan-Meier plot"],
       macros: ["%rich_kaplan_meier_plot()"],
       badges: ["Graph","Output/Visualization","MIT"],
-      links: [{text:"rich_kaplan_meier_plot", href:"https://github.com/PharmaForest/rich_kaplan_meier_plot"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"rich_kaplan_meier_plot", href:"https://github.com/PharmaForest/rich_kaplan_meier_plot"}],
       layout: {x: 314, y: 943, scale: 0.70},
     },
     mergeNSV: {
@@ -687,7 +687,7 @@ const repositories = {
       features: ["SDTM", "non-standard variables", "SUPP<domain>", "NS<domain>"],
       macros: ["%merge_nsv()"],
       badges: ["SDTM","Non-Standard Variables","NSV","Data Utility","MIT"],
-      links: [{text:"mergeNSV", href:"https://github.com/PharmaForest/mergeNSV"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"mergeNSV", href:"https://github.com/PharmaForest/mergeNSV"}],
       layout: {x: 424, y: 943, scale: 0.59},
     },
     StepTimeScope: {
@@ -701,7 +701,7 @@ const repositories = {
       features: ["Time", "Step", "PROC SCAPROC"],
       macros: ["%timer_start()", "%timer_end()"],
       badges: ["Time","Step","PROC SCAPROC", "Other","MIT"],
-      links: [{text:"StepTimeScope", href:"https://github.com/PharmaForest/StepTimeScope"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"StepTimeScope", href:"https://github.com/PharmaForest/StepTimeScope"}],
       layout: {x: 530, y: 938, scale: 0.53},
     },
     SAS_definer: {
@@ -715,7 +715,7 @@ const repositories = {
       features: ["define.xml", "excel spec", "XML"],
       macros: ["%createDefine()"],
       badges: ["define.xml", "excel spec", "XML", "Other","MIT"],
-      links: [{text:"SAS_definer", href:"https://github.com/PharmaForest/sas_definer"}, {navigatorKey: "askDrForest"}],
+      links: [{text:"SAS_definer", href:"https://github.com/PharmaForest/sas_definer"}],
       layout: {x: 40, y: 1039, scale: 0.60},
     },
 }
